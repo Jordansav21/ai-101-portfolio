@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 101 Portfolio</title>
+
+  <style>
+    :root {
+      --maroon: #641b32;
+      --gold: #d6a52a;
+      --cream: #fffaf0;
+      --dark: #29252a;
+      --light: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--cream);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--maroon);
+      color: white;
+      text-align: center;
+      padding: 65px 20px;
+      border-bottom: 7px solid var(--gold);
+    }
+
+    header h1 {
+      font-size: 2.6rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+    }
+
+    nav {
+      background: white;
+      padding: 15px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      box-shadow: 0 2px 8px #00000015;
+    }
+
+    nav a {
+      color: var(--maroon);
+      text-decoration: none;
+      font-weight: bold;
+      margin: 0 12px;
+    }
+
+    nav a:hover {
+      color: #a16c00;
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: auto;
+      padding: 25px 20px;
+    }
+
+    section {
+      margin: 45px 0;
+    }
+
+    h2 {
+      color: var(--maroon);
+      border-bottom: 3px solid var(--gold);
+      padding-bottom: 8px;
+    }
+
+    .project {
+      background: white;
+      padding: 25px;
+      margin: 25px 0;
+      border-radius: 12px;
+      box-shadow: 0 3px 12px #00000012;
+    }
+
+    .project h3 {
+      color: var(--maroon);
+      margin-top: 0;
+    }
+
+    .project-visual {
+      background: #f2e8df;
+      border: 2px dashed #a58b79;
+      border-radius: 8px;
+      padding: 30px 15px;
+      text-align: center;
+      margin: 15px 0;
+      color: #51443e;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #f3e5b9;
+      color: #49330a;
+      padding: 5px 10px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      margin: 3px;
+    }
+
+    .placeholder {
+      color: #795b18;
+      font-weight: bold;
+    }
+
+    .resume-list li {
+      margin-bottom: 12px;
+    }
+
+    footer {
+      background: var(--maroon);
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 50px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 5px 8px;
+      }
+
+      main {
+        padding: 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>My AI 101 Portfolio</h1>
+    <p>Projects, creativity, and learning through artificial intelligence</p>
+    <p>Alvernia University | Athletic Training</p>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#ai-use">AI Use</a>
+    <a href="#resume">Resume</a>
+  </nav>
+
+  <main>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I am a college student studying Athletic Training at Alvernia
+        University. Throughout my AI 101 class, I have learned how artificial
+        intelligence can be used to create projects, solve problems, and
+        communicate information in different ways. My work includes
+        developing a browser-based video game, creating an educational
+        resource tour, and exploring how AI can support creative ideas.
+        I enjoy learning through hands-on projects and finding ways to
+        connect technology with real-world interests. This portfolio
+        highlights the projects I worked on, the role AI played in creating
+        them, and the skills I developed throughout the course. It also
+        shows how I reviewed AI-generated work and made decisions about
+        what needed to be improved.
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2>My AI 101 Projects</h2>
+
+      <article class="project">
+        <h3>1. Golden Wolfe Rush 3D</h3>
+        <span class="tag">Game Development</span>
+        <span class="tag">HTML</span>
+        <span class="tag">AI-Assisted Design</span>
+
+        <div class="project-visual">
+          <strong>Golden Wolfe Rush 3D Screenshot</strong>
+          <p>Add a screenshot of your actual game here.</p>
+        </div>
+
+        <p><strong>Project Overview:</strong> Golden Wolfe Rush 3D is a
+        browser-based endless runner inspired by games such as Subway Surfers.
+        It features an Alvernia Golden Wolfe character, a campus-inspired
+        theme, obstacles, collectible tokens, and a temporary power-up.</p>
+
+        <h4>Case Study</h4>
+        <p>
+          I created Golden Wolfe Rush 3D as a racing-style game for my AI 101
+          class. My original idea was to make an endless runner featuring
+          Alvernia University's Golden Wolfe mascot. I wanted the game to
+          have a similar feel to Subway Surfers while using Alvernia-inspired
+          colors and themes. I started with the idea of a 2D pixel-art game,
+          but as the project developed, I decided to make it look more
+          three-dimensional and have smoother animations.
+        </p>
+        <p>
+          AI helped me develop the game's structure and create the HTML
+          code. It also helped with features such as the three-lane track,
+          jumping, sliding, obstacles, collectible tokens, and the Golden
+          Dash power-up. The game uses a 2D HTML canvas with perspective
+          effects to create a 3D-style appearance rather than a full 3D game
+          engine. I contributed the original concept, Alvernia theme, and
+          decisions about the features and changes I wanted.
+        </p>
+        <p>
+          During development, I adjusted the original idea by requesting
+          more depth, smoother movement, and additional gameplay features.
+          I also had to work through publishing issues while trying to
+          upload the game to GitHub Pages. This project taught me that
+          creating a game with AI still requires planning, reviewing code,
+          and checking whether the features work as expected. My next step
+          is to complete real playtesting, make improvements based on
+          feedback, and capture a gameplay video.
+        </p>
+
+        <h4>AI Use</h4>
+        <p>
+          I used AI to help generate and revise the game's HTML and
+          JavaScript, develop gameplay features, and troubleshoot code.
+          I provided the original concept and directed the design changes.
+          I am responsible for checking the final game and making sure
+          its features work correctly.
+        </p>
+
+        <h4>What I Would Do Next</h4>
+        <p>
+          I would test the game with other players, improve any controls
+          or gameplay issues, and add more levels, sounds, and features.
+        </p>
+
+        <p><strong>Game link:</strong>
+          <span class="placeholder">Add your published game URL here.</span>
+        </p>
+        <p><strong>Gameplay clip:</strong>
+          <span class="placeholder">Add your 20–40 second gameplay clip or GIF here.</span>
+        </p>
+        <p><strong>Design process:</strong>
+          <span class="placeholder">Add an image of your GDD.md or AGENT_TASKS.md here.</span>
+        </p>
+      </article>
+
+      <article class="project">
+        <h3>2. Athletic Training Resource Tour</h3>
+        <span class="tag">Tour Lab</span>
+        <span class="tag">Research</span>
+        <span class="tag">Testing</span>
+
+        <div class="project-visual">
+          <strong>Athletic Training Resource Tour</strong>
+          <p>Add your Tour Lab portfolio poster or project screenshot here.</p>
+        </div>
+
+        <h4>Case Study</h4>
+        <p>
+          For this project, I worked on an educational resource tour connected
+          to my interest in Athletic Training. The goal was to create a tour
+          that could help people explore healthcare and sports-related
+          resources. I used AI to help develop the project and organize the
+          information, while also researching the locations and checking
+          that the information was accurate.
+        </p>
+        <p>
+          My work included adding resource locations, improving the tour
+          experience, and working on features that made the project easier
+          to use. I also worked with the Slow Tour feature and reviewed the
+          project through manual and automated testing. This helped me
+          understand that AI-generated projects need to be checked instead
+          of automatically assuming that everything works correctly.
+        </p>
+
+        <h4>AI Use</h4>
+        <p>
+          I used AI to help with coding, project development, and
+          troubleshooting. I contributed the Athletic Training focus,
+          researched the resources, reviewed the information, and checked
+          the project through testing.
+        </p>
+
+        <h4>What I Would Do Next</h4>
+        <p>
+          I would add more verified healthcare and athletic training
+          locations, improve the information for each stop, and continue
+          testing the tour with users.
+        </p>
+
+        <p><strong>Project link:</strong>
+          <span class="placeholder">Add your published Tour Lab URL here.</span>
+        </p>
+      </article>
+
+      <article class="project">
+        <h3>3. Third AI 101 Project</h3>
+        <span class="tag">Additional Project</span>
+
+        <p>
+          This section is reserved for another project completed in AI 101.
+          Add its title, screenshot, project link, case study, AI Use
+          statement, and next steps before submitting the portfolio.
+        </p>
+        <p class="placeholder">
+          Replace this section with your actual third AI 101 project.
+        </p>
+      </article>
+
+    </section>
+
+    <section id="ai-use">
+      <h2>About My Use of AI</h2>
+      <p>
+        Throughout AI 101, I used artificial intelligence as a tool to help
+        develop ideas, organize information, write and revise code, and
+        troubleshoot problems. AI helped me move from an idea to a working
+        project, but I still had to make decisions about what I wanted to
+        create. I learned that AI can make mistakes, so it is important to
+        review its responses, test its work, and check information for
+        accuracy. I also learned that giving AI clear instructions can
+        improve the results. I do not consider AI a replacement for my
+        own thinking. Instead, I see it as a tool that can support my
+        creativity, learning, and problem-solving when I use it responsibly.
+      </p>
+    </section>
+
+    <section id="resume">
+      <h2>AI Skills and Resume Highlights</h2>
+      <ul class="resume-list">
+        <li>Used AI tools to brainstorm, develop, and improve digital projects.</li>
+        <li>Created and revised a browser-based game using HTML and JavaScript with AI assistance.</li>
+        <li>Practiced testing, troubleshooting, and reviewing AI-generated work for accuracy.</li>
+        <li>Applied AI tools to research, organize information, and create educational resources.</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>AI 101 Portfolio | Alvernia University</p>
+    <p>Created as part of my AI 101 coursework.</p>
+  </footer>
+
+</body>
+</html>
